@@ -3738,6 +3738,981 @@ html {
 }
 
 
+/*tab 2027 2028*/
+.ha-al-wrapper {
+  width: 100%;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 28px 16px;
+  font-family: 'Noto Sans Sinhala', 'Poppins', system-ui, -apple-system, sans-serif;
+}
+
+.ha-al-wrapper *,
+.ha-al-wrapper *::before,
+.ha-al-wrapper *::after {
+  box-sizing: border-box;
+}
+
+/* Dark & White Theme Mix */
+.ha-al-dark-box {
+  background: linear-gradient(145deg, #111116, #191922);
+  color: #ffffff;
+  border: 1px solid rgba(251, 191, 36, 0.28);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+.ha-al-white-box {
+  background-color: #ffffff;
+  color: #141419;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+}
+
+/* Selector Card */
+.ha-al-selector-card {
+  border-radius: 18px;
+  padding: 28px 22px;
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.ha-al-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(251, 191, 36, 0.14);
+  color: #fbbf24;
+  border: 1px solid rgba(251, 191, 36, 0.35);
+  margin-bottom: 10px;
+}
+
+.ha-al-heading {
+  margin: 0 0 8px 0;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.ha-al-subtext {
+  margin: 0 auto 20px auto;
+  max-width: 600px;
+  font-size: 14px;
+  line-height: 1.55;
+  color: #cbd5e1;
+}
+
+.ha-al-btn-group {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.ha-al-batch-btn {
+  min-width: 140px;
+  padding: 12px 24px;
+  border-radius: 12px;
+  border: 1.5px solid #fbbf24;
+  background: transparent;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.22s ease;
+  font-family: inherit;
+}
+
+.ha-al-batch-btn:hover {
+  border-color: #f97316;
+  transform: translateY(-1px);
+}
+
+.ha-al-batch-btn.is-active {
+  background: linear-gradient(135deg, #fbbf24 0%, #f97316 100%);
+  color: #111116;
+  border-color: transparent;
+  box-shadow: 0 6px 18px rgba(249, 115, 22, 0.32);
+}
+
+/* Show / Hide Panels */
+.ha-al-panel {
+  display: none;
+}
+
+.ha-al-panel.is-active {
+  display: block;
+}
+
+/* Blocks */
+.ha-al-block {
+  border-radius: 18px;
+  padding: 24px 22px;
+  margin-bottom: 22px;
+}
+
+.ha-al-block-title {
+  margin: 0 0 16px 0;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.ha-al-white-box .ha-al-block-title {
+  color: #111116;
+}
+
+.ha-al-dark-box .ha-al-block-title {
+  color: #fbbf24;
+}
+
+/* Tute Cover + Current Lesson */
+.ha-al-tute-grid {
+  display: grid;
+  grid-template-columns: 230px 1fr;
+  gap: 22px;
+  align-items: center;
+}
+
+.ha-al-tute-cover {
+  width: 100%;
+  aspect-ratio: 1280 / 901;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 2px solid #f97316;
+  display: block;
+}
+
+.ha-al-badge-pill {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  background: #fff7ed;
+  color: #ea580c;
+  border: 1px solid #fed7aa;
+  margin-bottom: 10px;
+}
+
+.ha-al-lesson-name {
+  margin: 0 0 8px 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: #111116;
+}
+
+.ha-al-lesson-desc {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: #374151;
+}
+
+/* YouTube Videos */
+.ha-al-video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.ha-al-video-card {
+  background: #1a1a24;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.ha-al-video-player {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #000000;
+}
+
+.ha-al-video-player iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+.ha-al-video-meta {
+  padding: 12px 14px;
+}
+
+.ha-al-video-type {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  color: #fbbf24;
+  margin-bottom: 4px;
+}
+
+.ha-al-video-title {
+  margin: 0;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: #ffffff;
+  line-height: 1.4;
+}
+
+/* Timetable */
+.ha-al-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.ha-al-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 460px;
+  font-size: 14px;
+}
+
+.ha-al-table th,
+.ha-al-table td {
+  padding: 12px 14px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.ha-al-table th {
+  background: #fff7ed;
+  color: #9a3412;
+  font-weight: 700;
+}
+
+.ha-al-table td {
+  color: #1f2937;
+}
+
+.ha-al-online-pill {
+  display: inline-block;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  background: #fef3c7;
+  color: #b45309;
+}
+
+/* Mobile Responsive */
+@media (max-width: 720px) {
+  .ha-al-tute-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .ha-al-tute-cover {
+    max-width: 220px;
+    margin: 0 auto;
+  }
+
+  .ha-al-video-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .ha-al-wrapper {
+    padding: 18px 12px;
+  }
+
+  .ha-al-selector-card,
+  .ha-al-block {
+    padding: 18px 14px;
+    border-radius: 14px;
+  }
+
+  .ha-al-heading {
+    font-size: 19px;
+  }
+
+  .ha-al-batch-btn {
+    flex: 1 1 120px;
+    min-width: 0;
+    padding: 11px 14px;
+    font-size: 14px;
+  }
+}
+
+
+/*time*/
+.ha-tt-section {
+  width: 100%;
+  background-color: #050507;
+  padding: 44px 20px;
+  font-family: 'Noto Sans Sinhala', 'Poppins', system-ui, -apple-system, sans-serif;
+}
+
+.ha-tt-section *,
+.ha-tt-section *::before,
+.ha-tt-section *::after {
+  box-sizing: border-box;
+}
+
+.ha-tt-grid {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+  align-items: start;
+}
+
+.ha-tt-batch-card {
+  background: radial-gradient(circle at top left, rgba(255, 140, 0, 0.08), rgba(10, 10, 14, 0.96) 55%);
+  border: 1.5px solid #e66a00;
+  border-radius: 16px;
+  padding: 28px 26px;
+  box-shadow: 0 0 24px rgba(255, 106, 0, 0.14);
+}
+
+.ha-tt-badge {
+  display: inline-block;
+  background-color: #ffc400;
+  color: #111111;
+  font-size: 13px;
+  font-weight: 800;
+  padding: 4px 12px;
+  border-radius: 6px;
+  letter-spacing: 0.4px;
+  margin-bottom: 14px;
+}
+
+.ha-tt-institute {
+  margin: 0 0 14px 0;
+  font-size: 23px;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.35;
+}
+
+.ha-tt-divider {
+  width: 100%;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.14);
+  margin-bottom: 20px;
+}
+
+.ha-tt-class-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.ha-tt-class-item {
+  background: rgba(255, 255, 255, 0.02);
+  border-left: 3.5px solid #ff7b00;
+  border-radius: 0 10px 10px 0;
+  padding: 12px 16px;
+}
+
+.ha-tt-class-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #ffc400;
+  margin-bottom: 5px;
+  line-height: 1.35;
+}
+
+.ha-tt-class-time {
+  font-size: 14.5px;
+  color: #e5e7eb;
+  line-height: 1.65;
+}
+
+/* Tablet & Mobile Responsive */
+@media (max-width: 820px) {
+  .ha-tt-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+}
+
+@media (max-width: 480px) {
+  .ha-tt-section {
+    padding: 28px 12px;
+  }
+
+  .ha-tt-batch-card {
+    padding: 22px 16px;
+    border-radius: 14px;
+  }
+
+  .ha-tt-institute {
+    font-size: 20px;
+  }
+
+  .ha-tt-class-title {
+    font-size: 15px;
+  }
+
+  .ha-tt-class-time {
+    font-size: 13.5px;
+  }
+}
+
+
+/*pay box*/
+.ha-fee-section {
+  width: 100%;
+  background-color: #050507;
+  padding: 44px 20px;
+  font-family: 'Noto Sans Sinhala', 'Poppins', system-ui, -apple-system, sans-serif;
+}
+
+.ha-fee-section *,
+.ha-fee-section *::before,
+.ha-fee-section *::after {
+  box-sizing: border-box;
+}
+
+.ha-fee-container {
+  max-width: 1060px;
+  margin: 0 auto;
+}
+
+.ha-fee-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.ha-fee-badge {
+  display: inline-block;
+  background: rgba(255, 196, 0, 0.14);
+  color: #ffc400;
+  border: 1px solid rgba(255, 196, 0, 0.35);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  padding: 4px 14px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+.ha-fee-title {
+  margin: 0 0 8px 0;
+  font-size: 24px;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.35;
+}
+
+.ha-fee-subtitle {
+  margin: 0;
+  font-size: 14.5px;
+  color: #cbd5e1;
+}
+
+/* 3 Column Grid */
+.ha-fee-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  align-items: stretch;
+}
+
+.ha-fee-card {
+  position: relative;
+  background: linear-gradient(145deg, #101015, #171720);
+  border: 1.5px solid rgba(255, 196, 0, 0.25);
+  border-radius: 16px;
+  padding: 28px 22px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  transition: transform 0.22s ease, border-color 0.22s ease;
+}
+
+.ha-fee-card:hover {
+  transform: translateY(-3px);
+  border-color: #ff7b00;
+}
+
+/* Highlighted Combo Card (Theory + Revision) */
+.ha-fee-featured {
+  background: radial-gradient(circle at top, rgba(255, 140, 0, 0.18), #121218 65%);
+  border: 2px solid #ff7b00;
+  box-shadow: 0 10px 28px rgba(255, 123, 0, 0.18);
+}
+
+.ha-fee-save-tag {
+  display: inline-block;
+  align-self: center;
+  background: linear-gradient(135deg, #ffc400 0%, #ff7b00 100%);
+  color: #111111;
+  font-size: 11.5px;
+  font-weight: 800;
+  padding: 4px 12px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+
+.ha-fee-plan-name {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffc400;
+  margin-bottom: 6px;
+}
+
+.ha-fee-plan-sub {
+  font-size: 13.5px;
+  color: #d1d5db;
+  margin-bottom: 18px;
+  line-height: 1.45;
+}
+
+.ha-fee-price {
+  font-size: 32px;
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1.2;
+}
+
+.ha-fee-currency {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ff7b00;
+}
+
+.ha-fee-period {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: #9ca3af;
+  margin-top: 4px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 820px) {
+  .ha-fee-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .ha-fee-featured {
+    order: -1; /* Mobile වලදී Theory + Revision card එක මුලින්ම පෙන්වයි */
+  }
+}
+
+@media (max-width: 480px) {
+  .ha-fee-section {
+    padding: 30px 14px;
+  }
+
+  .ha-fee-title {
+    font-size: 20px;
+  }
+
+  .ha-fee-price {
+    font-size: 28px;
+  }
+}
+
+
+.ha-fee-section {
+  width: 100%;
+  background-color: #050507;
+  padding: 44px 20px;
+  font-family: 'Noto Sans Sinhala', 'Poppins', system-ui, -apple-system, sans-serif;
+}
+
+.ha-fee-section *,
+.ha-fee-section *::before,
+.ha-fee-section *::after {
+  box-sizing: border-box;
+}
+
+.ha-fee-container {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.ha-fee-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.ha-fee-badge {
+  display: inline-block;
+  background: rgba(255, 196, 0, 0.14);
+  color: #ffc400;
+  border: 1px solid rgba(255, 196, 0, 0.35);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  padding: 4px 14px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+.ha-fee-title {
+  margin: 0 0 8px 0;
+  font-size: 24px;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.35;
+}
+
+.ha-fee-subtitle {
+  margin: 0;
+  font-size: 14.5px;
+  color: #cbd5e1;
+}
+
+/* 2 Column Grid */
+.ha-fee-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  align-items: stretch;
+}
+
+.ha-fee-card {
+  position: relative;
+  background: linear-gradient(145deg, #101015, #171720);
+  border: 1.5px solid rgba(255, 196, 0, 0.25);
+  border-radius: 16px;
+  padding: 28px 22px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  transition: transform 0.22s ease, border-color 0.22s ease;
+}
+
+.ha-fee-card:hover {
+  transform: translateY(-3px);
+  border-color: #ff7b00;
+}
+
+/* Past Recordings & Tutes Highlight Box */
+.ha-fee-recording-box {
+  background: linear-gradient(145deg, #141218, #1d1714);
+  border: 1.5px dashed #ffc400;
+}
+
+.ha-fee-year-pill {
+  display: inline-block;
+  align-self: center;
+  background: rgba(255, 196, 0, 0.14);
+  color: #ffc400;
+  border: 1px solid rgba(255, 196, 0, 0.35);
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 3px 11px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+.ha-fee-orange-pill {
+  background: rgba(255, 123, 0, 0.16);
+  color: #ff9436;
+  border-color: rgba(255, 123, 0, 0.45);
+}
+
+.ha-fee-plan-name {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffc400;
+  margin-bottom: 6px;
+}
+
+.ha-fee-plan-sub {
+  font-size: 14px;
+  color: #e5e7eb;
+  margin-bottom: 16px;
+  line-height: 1.55;
+}
+
+.ha-fee-plan-sub strong {
+  color: #ff9436;
+}
+
+.ha-fee-price {
+  font-size: 30px;
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1.2;
+}
+
+.ha-fee-currency {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ff7b00;
+}
+
+.ha-fee-period {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: #9ca3af;
+  margin-top: 4px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 720px) {
+  .ha-fee-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .ha-fee-section {
+    padding: 30px 14px;
+  }
+
+  .ha-fee-title {
+    font-size: 20px;
+  }
+
+  .ha-fee-price {
+    font-size: 27px;
+  }
+}
+
+
+/*2027 count down*/
+.ha-cd-section {
+  width: 100%;
+  background-color: #050507;
+  padding: 44px 20px;
+  font-family: 'Noto Sans Sinhala', 'Poppins', system-ui, -apple-system, sans-serif;
+}
+
+.ha-cd-section *,
+.ha-cd-section *::before,
+.ha-cd-section *::after {
+  box-sizing: border-box;
+}
+
+.ha-cd-card {
+  max-width: 820px;
+  margin: 0 auto;
+  background: radial-gradient(circle at top, rgba(255, 140, 0, 0.14), #101016 68%);
+  border: 1.5px solid rgba(255, 196, 0, 0.35);
+  border-radius: 18px;
+  padding: 32px 24px;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+.ha-cd-badge {
+  display: inline-block;
+  background: rgba(255, 196, 0, 0.14);
+  color: #ffc400;
+  border: 1px solid rgba(255, 196, 0, 0.38);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 4px 14px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+.ha-cd-title {
+  margin: 0 0 6px 0;
+  font-size: 24px;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.35;
+}
+
+.ha-cd-target-date {
+  margin: 0 0 24px 0;
+  font-size: 14.5px;
+  color: #cbd5e1;
+}
+
+.ha-cd-target-date strong {
+  color: #ffc400;
+}
+
+/* 4-Box Countdown Grid */
+.ha-cd-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.ha-cd-box {
+  background: #0b0b0f;
+  border: 1.5px solid rgba(255, 123, 0, 0.45);
+  border-radius: 14px;
+  padding: 18px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.ha-cd-num {
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 1.15;
+  background: linear-gradient(135deg, #ffc400 0%, #ff7b00 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-variant-numeric: tabular-nums;
+}
+
+.ha-cd-label {
+  margin-top: 6px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #e5e7eb;
+}
+
+.ha-cd-status {
+  margin: 20px 0 0 0;
+  font-size: 13.5px;
+  color: #ff9436;
+}
+
+/* Mobile Responsive */
+@media (max-width: 640px) {
+  .ha-cd-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .ha-cd-num {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .ha-cd-section {
+    padding: 28px 14px;
+  }
+
+  .ha-cd-card {
+    padding: 24px 16px;
+    border-radius: 14px;
+  }
+
+  .ha-cd-title {
+    font-size: 20px;
+  }
+
+  .ha-cd-box {
+    padding: 15px 8px;
+  }
+}
+
+
+/*short vieo*/
+.ha-sh-section {
+  width: 100%;
+  background-color: #050507;
+  padding: 44px 20px;
+  font-family: 'Noto Sans Sinhala', 'Poppins', system-ui, -apple-system, sans-serif;
+}
+
+.ha-sh-section *,
+.ha-sh-section *::before,
+.ha-sh-section *::after {
+  box-sizing: border-box;
+}
+
+.ha-sh-card {
+  max-width: 540px;
+  margin: 0 auto;
+  background: radial-gradient(circle at top, rgba(255, 140, 0, 0.14), #101016 70%);
+  border: 1.5px solid rgba(255, 196, 0, 0.35);
+  border-radius: 18px;
+  padding: 28px 22px;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+.ha-sh-badge {
+  display: inline-block;
+  background: rgba(255, 196, 0, 0.14);
+  color: #ffc400;
+  border: 1px solid rgba(255, 196, 0, 0.38);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 4px 14px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+.ha-sh-title {
+  margin: 0 0 6px 0;
+  font-size: 22px;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.35;
+}
+
+.ha-sh-subtitle {
+  margin: 0 0 22px 0;
+  font-size: 14px;
+  color: #cbd5e1;
+  line-height: 1.5;
+}
+
+.ha-sh-player-wrap {
+  display: flex;
+  justify-content: center;
+}
+
+/* 9:16 Vertical Short Ratio */
+.ha-sh-player-box {
+  width: 100%;
+  max-width: 315px;
+  aspect-ratio: 9 / 16;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 2px solid #ff7b00;
+  background-color: #000000;
+  box-shadow: 0 10px 26px rgba(255, 123, 0, 0.2);
+}
+
+.ha-sh-player-box iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+.ha-sh-caption {
+  margin-top: 16px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffc400;
+  line-height: 1.5;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+  .ha-sh-section {
+    padding: 28px 14px;
+  }
+
+  .ha-sh-card {
+    padding: 22px 14px;
+    border-radius: 14px;
+  }
+
+  .ha-sh-title {
+    font-size: 19px;
+  }
+
+  .ha-sh-player-box {
+    max-width: 270px;
+    border-radius: 14px;
+  }
+}
+
 
   </style>
 </head>
@@ -3773,8 +4748,8 @@ html {
       </p>
 
       <div class="btn-group">
-        <a href="#register-form" class="btn btn-primary" data-aos="fade-up" data-aos-duration="2100">Online Class එකට එකතු වෙන්න</a>
-       <a href="#contact" class="btn btn-outline" data-aos="fade-up" data-aos-duration="2300">Whats app හරහා සම්බන්ද වන්න</a> 
+        <a href="#" class="btn btn-primary" data-aos="fade-up" data-aos-duration="2100">Online Class එකට එකතු වෙන්න</a>
+       <a href="#" class="btn btn-outline" data-aos="fade-up" data-aos-duration="2300">Whats app හරහා සම්බන්ද වන්න</a> 
       </div>
 
     </div>
@@ -3827,7 +4802,7 @@ html {
             <span class="ats-icon"></span>
             <div>
               <h4>Qualification</h4>
-              <p>පේරදෙණිය විශ්වවිද්‍යාලයේ සිසුවෙකි  <br> </p>
+              <p>පේරාදෙණිය විශ්වවිද්‍යාලයේ සිසුවෙකි  <br> </p>
             </div>
           </div>
 
@@ -3851,7 +4826,7 @@ html {
       </div>
 
     </div>
-  </div>
+  </div> 
 </section>
 
 
@@ -3875,106 +4850,244 @@ html {
 
 </div>
 
-
-
-<section class="ha-yt-showcase-section">
-  <div class="ha-yt-container">
+<!-- Home Artist - YouTube Short Embedded Player Section -->
+<section class="ha-sh-section scroll-anim fade-up" id="haYtShortSection">
+  <div class="ha-sh-card">
     
-    <!-- Section Header -->
-    <div class="ha-yt-header scroll-anim fade-up">
-      
-      <h2 class="ha-yt-title">අපේ Media පන්තියේ <span>උගන්වන ආකාරය</span></h2> <br>
-      <p class="ha-yt-subtitle">2027 Revesion Class (1 Day)</p>
+    <h2 class="ha-sh-title scroll-anim fade-up">සරසවියට පාර කියන Media පන්තිය</h2>
+    
+
+    <div class="ha-sh-player-wrap">
+      <div class="ha-sh-player-box">
+        <!-- Short එකේ Video ID එක මෙතන YOUR_SHORT_ID වෙනුවට දාන්න -->
+        <iframe
+          src="https://www.youtube.com/embed/5wv4R-Xj96A?rel=0"
+          title="YouTube Short Video"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
     </div>
 
-    <!-- Main Showcase Card -->
-    <div class="ha-yt-card" style="margin-top: -40px;">
-      
-      <!-- Left / Top: Video Player Wrapper -->
-      <div class="ha-yt-video-col" >
-        <div class="ha-yt-player-wrapper" data-video-id="83zZ87Sw8xo">
-          <!-- High-Res Thumbnail (Fallback handled via JS) -->
-          <img 
-            src="https://img.youtube.com/vi/83zZ87Sw8xo/maxresdefault.jpg" 
-            alt="2027 Revesion Class" 
-            class="ha-yt-thumbnail"
-            loading="lazy"
-          />
-          <div class="ha-yt-overlay"></div>
-          
-          <!-- Custom Play Button -->
-          <button type="button" class="ha-yt-play-btn" aria-label="වීඩියෝව නරඹන්න">
-            <span class="ha-yt-play-pulse"></span>
-            <svg viewBox="0 0 24 24" fill="currentColor" class="ha-yt-play-icon">
-              <path d="M8 5v14l11-7z"/>
-            </svg>
-          </button>
+   
+  </div>
+</section>
 
-          <div class="ha-yt-duration-tag">▶ වීඩියෝව නරඹන්න</div>
+
+
+<!-- Home Artist - 2027 / 2028 A/L Class Selector (Pure HTML Content Panels) -->
+<section class="ha-al-wrapper scroll-anim fade-up" id="haAlBatchSection">
+
+  <!-- Top Selector Card (Dark Theme) -->
+  <div class="ha-al-selector-card ha-al-dark-box">
+    <span class="ha-al-tag">A/L BATCH FILTER</span>
+    <h2 class="ha-al-heading">ඔබගේ පන්තිය අනුව විස්තර තෝරන්න</h2>
+    <p class="ha-al-subtext">2027 හෝ 2028 වසර තෝරා එම වසරට අදාළ පාඩම්, YouTube පන්ති සහ කාලසටහන බලන්න.</p>
+
+    <div class="ha-al-btn-group">
+      <button type="button" class="ha-al-batch-btn is-active" data-batch="2027" onclick="haShowBatch('2027')">
+        2027 A/L
+      </button>
+      <button type="button" class="ha-al-batch-btn" data-batch="2028" onclick="haShowBatch('2028')">
+        2028 A/L
+      </button>
+    </div>
+  </div>
+
+  <!-- ==================== 2027 A/L PANEL ==================== -->
+  <div class="ha-al-panel is-active" id="haPanel2027">
+
+    <!-- 1. Tute Cover & Current Lesson (White Block) -->
+    <div class="ha-al-block ha-al-white-box">
+      <h3 class="ha-al-block-title"> මේ දිනවල පාඩම සහ නිබන්ධන (2027)</h3>
+      <div class="ha-al-tute-grid">
+        <img
+          src="2027.jpg"
+          alt="2027 Tute Cover"
+          class="ha-al-tute-cover"
+        />
+        <div>
+          <span class="ha-al-badge-pill">මේ දිනවල පාඩම</span>
+          <h4 class="ha-al-lesson-name">සන්නිවේදනයේ ස්වරූප ආකෘති </h4>
+          <p class="ha-al-lesson-desc">මෙම පාඩමට අදාළ නිබන්ධන (Tute) සහ ප්‍රශ්න පත්‍ර සාකච්ඡාව මේ දිනවල පන්තිය තුළ සිදු කෙරේ.</p>
         </div>
       </div>
+    </div>
 
+    <!-- 2. YouTube Theory & Revision Videos (Dark Block) -->
+    <div class="ha-al-block ha-al-dark-box">
+      <h3 class="ha-al-block-title"> 2027 Theory & Revision Class Videos</h3>
+      <div class="ha-al-video-grid">
+
+        <!-- 2027 Theory Class 1st Day -->
+        <div class="ha-al-video-card">
+          <div class="ha-al-video-player">
+            <iframe
+              src="https://www.youtube.com/embed/83zZ87Sw8xo?rel=0"
+              title="2027 Theory Class 1st Day"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="ha-al-video-meta">
+            <span class="ha-al-video-type">2027 Theory Class - 1st Day</span>
+            <h4 class="ha-al-video-title">2027 Theory Class 1st Day Video </h4>
+          </div>
+        </div>
+
+        <!-- 2027 Revision Class 1st Day -->
+        <div class="ha-al-video-card">
+          <div class="ha-al-video-player">
+            <iframe
+              src="https://www.youtube.com/embed/z6zTWEDsTxc?rel=0"
+              title="2027 Revision Class 1st Day"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="ha-al-video-meta">
+            <span class="ha-al-video-type">2027 Revision Class - 1st Day</span>
+            <h4 class="ha-al-video-title">2027 Revision Class 1st Day Video</h4>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+     <!-- Home Artist - Class Timetable (2027 & 2028 Side-by-Side Cards) -->
+<section class="ha-tt-section" id="haClassTimetable">
+  <div class="ha-tt-grid">
+
+    <!-- 2027 A/L Column -->
+    <div class="ha-tt-batch-card">
+      <span class="ha-tt-badge">2027 A/L</span>
+      <h3 class="ha-tt-institute">පන්ති කාල සටහන</h3>
+      <div class="ha-tt-divider"></div>
+
+      <div class="ha-tt-class-list">
+        <!-- Theory Class -->
+        <div class="ha-tt-class-item">
+          <div class="ha-tt-class-title">Theory Class</div>
+          <div class="ha-tt-class-time">සෑම සිකුරාදාම | ප.ව. 6.00 - 8.00</div>
+        </div>
+
+        <!-- Revision Class -->
+        <div class="ha-tt-class-item">
+          <div class="ha-tt-class-title">Revision Class</div>
+          <div class="ha-tt-class-time">සෑම සිකුරාදාම | පෙ.ව. 9.00 - 12.00</div>
+        </div>
+
+        <!-- Paper Class -->
+        <!-- <div class="ha-tt-class-item">
+          <div class="ha-tt-class-title">Paper Class</div>
+          <div class="ha-tt-class-time">
+            සෑම සිකුරාදාම |<br>
+            (පේපරය ලියවීම) ප.ව. 2.30 - 5.30<br>
+            (සාකච්ඡාව) ප.ව. 5.30 - 7.30
+          </div>
+        </div> -->
+      </div>
+    </div>
+
+    <!-- 2028 A/L Column -->
+    <!-- <div class="ha-tt-batch-card">
+      <span class="ha-tt-badge">2028 A/L</span>
+      <h3 class="ha-tt-institute">සිප්ලන් - මහනුවර</h3>
+      <div class="ha-tt-divider"></div>
+
+      <div class="ha-tt-class-list">
        
-
-      <!-- Right / Bottom: Achievement Details -->
-      <!-- <div class="ha-yt-info-col">
-        <div class="ha-yt-rank-pill scroll-anim fade-up">
-          <span class="ha-yt-trophy"></span> කෑගල්ල දිස්ත්‍රික්කයේ 08 වන ස්ථානය
+        <div class="ha-tt-class-item">
+          <div class="ha-tt-class-title">Theory Class</div>
+          <div class="ha-tt-class-time">සෑම සෙනසුරාදාම | පෙ.ව. 8.00 - 12.00</div>
         </div>
-        
-        <h3 class="ha-yt-student-name scroll-anim fade-up">ශෙහාන් සංගීත්</h3>
-        <p class="ha-yt-result-highlight scroll-anim fade-up">A/L විභාගයෙන් <span>A සාමාර්ථ 3ක්</span> සමඟින් විශිෂ්ට ජයග්‍රහණයක්</p>
-        
-        <p class="ha-yt-description scroll-anim fade-up">
-          කෑගල්ල දිස්ත්‍රික්කයේ 8 වන ස්ථානය හිමිකර ගනිමින් ඉංජිනේරු පීඨයට සුදුසුකම් ලැබූ ශෙහාන් සංගීත් පුතා, Full Papers ලිවීමෙන් කාලය කළමනාකරණය කරගත් ආකාරය සහ Chemistry A සාමාර්ථයක් කරා ගිය ගමන් මග පිළිබඳව දැක්වූ අදහස්.
-        </p>
 
-        <div class="ha-yt-meta-footer scroll-anim fade-up">
-          <span class="ha-yt-meta-item"> Full Paper Class අත්දැකීම්</span>
-          <span class="ha-yt-meta-item"> District Rank 08 - Kegalle</span>
+   
+        <div class="ha-tt-class-item">
+          <div class="ha-tt-class-title">Paper Class</div>
+          <div class="ha-tt-class-time">සෑම සිකුරාදාම | ප.ව. 2.30 - 5.30</div>
         </div>
-      </div> -->
-
-    </div>
+      </div>
+    </div> -->
 
   </div>
 </section>
 
+<!-- Home Artist - 2027 A/L Countdown Section (Target: 2027-08-10) -->
+<section class="ha-cd-section" id="haAl2027Countdown">
+  <div class="ha-cd-card">
+    <span class="ha-cd-badge">2027 A/L COUNTDOWN</span>
+    <h2 class="ha-cd-title">2027 A/L ආරම්භයට තව කාලය</h2>
+    <p class="ha-cd-target-date">ඉලක්කගත දිනය: <strong>2027 අගෝස්තු 10</strong></p>
 
-<section class="ha-yt-showcase-section" style="margin-top: -80px;">
- <div class="ha-yt-header scroll-anim fade-up">
-      
-      <h2 class="ha-yt-title"> <span></span></h2> <br>
-      <p class="ha-yt-subtitle">2027 Theory Class (1 Day)</p>
+    <div class="ha-cd-grid" role="timer" aria-live="polite">
+      <div class="ha-cd-box">
+        <span class="ha-cd-num" id="haCdDays">000</span>
+        <span class="ha-cd-label">දින</span>
+      </div>
+
+      <div class="ha-cd-box">
+        <span class="ha-cd-num" id="haCdHours">00</span>
+        <span class="ha-cd-label">පැය</span>
+      </div>
+
+      <div class="ha-cd-box">
+        <span class="ha-cd-num" id="haCdMinutes">00</span>
+        <span class="ha-cd-label">මිනිත්තු</span>
+      </div>
+
+      <div class="ha-cd-box">
+        <span class="ha-cd-num" id="haCdSeconds">00</span>
+        <span class="ha-cd-label">තත්පර</span>
+      </div>
     </div>
-  <div class="ha-yt-container">
+
     
-  
+  </div>
+</section>
 
-    <!-- Main Showcase Card -->
-    <div class="ha-yt-card" style="margin-top: -40px;">
-      
-      <!-- Left / Top: Video Player Wrapper -->
-      <div class="ha-yt-video-col">
-        <div class="ha-yt-player-wrapper" data-video-id="z6zTWEDsTxc">
-          <!-- High-Res Thumbnail (Fallback handled via JS) -->
-          <img 
-            src="https://img.youtube.com/vi/z6zTWEDsTxc/maxresdefault.jpg" 
-            alt="2027 Theory Class" 
-            class="ha-yt-thumbnail"
-            loading="lazy"
-          />
-          <div class="ha-yt-overlay"></div>
-          
-          <!-- Custom Play Button -->
-          <button type="button" class="ha-yt-play-btn" aria-label="වීඩියෝව නරඹන්න">
-            <span class="ha-yt-play-pulse"></span>
-            <svg viewBox="0 0 24 24" fill="currentColor" class="ha-yt-play-icon">
-              <path d="M8 5v14l11-7z"/>
-            </svg>
-          </button>
+<!-- Home Artist - Class Fees Section -->
+<section class="ha-fee-section" id="haClassFees">
+  <div class="ha-fee-container">
 
-          <div class="ha-yt-duration-tag">▶ වීඩියෝව නරඹන්න</div>
+    <!-- Section Header -->
+    <div class="ha-fee-header">
+      <span class="ha-fee-badge">2027 A/L CLASS FEES</span>
+      <h2 class="ha-fee-title">මාසික පන්ති ගාස්තු විස්තර</h2>
+      <p class="ha-fee-subtitle">ඔබ සහභාගී වන පන්තියට අදාළ මාසික පන්ති ගාස්තුව පහත පරිදි වේ</p>
+    </div>
+
+    <!-- 3 Fee Cards Grid -->
+    <div class="ha-fee-grid">
+
+      <!-- Theory Only -->
+      <div class="ha-fee-card">
+        <div class="ha-fee-plan-name">Theory Class</div>
+        <div class="ha-fee-plan-sub">2027 සිද්ධාන්ත පන්තිය පමණක්</div>
+        <div class="ha-fee-price">
+          <span class="ha-fee-currency">රු.</span> 2,500
+          <span class="ha-fee-period">/ මාසයකට</span>
+        </div>
+      </div>
+
+      <!-- Theory + Revision (Highlighted Combo) -->
+      <div class="ha-fee-card ha-fee-featured">
+        <span class="ha-fee-save-tag">විශේෂ පැකේජය (රු. 1,500 ඉතිරි)</span>
+        <div class="ha-fee-plan-name">Theory + Revision</div>
+        <div class="ha-fee-plan-sub">පන්ති දෙකම සඳහා එක්ව සහභාගී වන්නන්ට</div>
+        <div class="ha-fee-price">
+          <span class="ha-fee-currency">රු.</span> 3,500
+          <span class="ha-fee-period">/ මාසයකට</span>
+        </div>
+      </div>
+
+      <!-- Revision Only -->
+      <div class="ha-fee-card">
+        <div class="ha-fee-plan-name">Revision Class</div>
+        <div class="ha-fee-plan-sub">2027 පුනරීක්ෂණ පන්තිය පමණක්</div>
+        <div class="ha-fee-price">
+          <span class="ha-fee-currency">රු.</span> 2,500
+          <span class="ha-fee-period">/ මාසයකට</span>
         </div>
       </div>
 
@@ -3984,180 +5097,145 @@ html {
 </section>
 
 
-  
+  </div>
 
-<section class="ha-class-section">
-  <div class="ha-class-container">
+  <!-- ==================== 2028 A/L PANEL ==================== -->
+  <div class="ha-al-panel" id="haPanel2028">
+
+    <!-- 1. Tute Cover & Current Lesson (White Block) -->
+    <div class="ha-al-block ha-al-white-box">
+      <h3 class="ha-al-block-title"> මේ දිනවල පාඩම සහ නිබන්ධන (2028)</h3>
+      <div class="ha-al-tute-grid">
+        <img
+          src="2028.jpg"
+          alt="2028 Tute Cover"
+          class="ha-al-tute-cover"
+        />
+        <div>
+          <span class="ha-al-badge-pill">මේ දිනවල පාඩම</span>
+          <!-- <h4 class="ha-al-lesson-name">2028 පාඩමේ නම මෙතනට දාන්න</h4> -->
+          <p class="ha-al-lesson-desc">2028 කණ්ඩායම සඳහා මූලික සංකල්ප සහ පාඩම් නිබන්ධන මෙම කාලය තුළ ආවරණය කෙරේ.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. YouTube Theory & Revision Videos (Dark Block) -->
+    <div class="ha-al-block ha-al-dark-box">
+      <h3 class="ha-al-block-title"> 2028 Theory & Revision Class Videos</h3>
+      <div class="ha-al-video-grid">
+
+        <!-- 2028 Theory Class 1st Day -->
+        <div class="ha-al-video-card">
+          <div class="ha-al-video-player">
+            <iframe
+              src="https://www.youtube.com/embed/oFaL-Dc0IhI?rel=0"
+              title="2028 Theory Class 1st Day"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="ha-al-video-meta">
+            <span class="ha-al-video-type">2028 Theory Class - 1st Day</span>
+            <h4 class="ha-al-video-title">2028 Theory Class 1st Day Video Title</h4>
+          </div>
+        </div>
+
+        <!-- 2028 Revision Class 1st Day -->
+        <!-- <div class="ha-al-video-card">
+          <div class="ha-al-video-player">
+            <iframe
+              src="https://www.youtube.com/embed/YOUR_2028_REVISION_YT_ID?rel=0"
+              title="2028 Revision Class 1st Day"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="ha-al-video-meta">
+            <span class="ha-al-video-type">2028 Revision Class - 1st Day</span>
+            <h4 class="ha-al-video-title">2028 Revision Class 1st Day Video Title</h4>
+          </div>
+        </div> -->
+
+      </div>
+    </div>
+
+    <!-- 3. Online Timetable (White Block) -->
     
-    <!-- Section Title -->
-    <div class="ha-class-header scroll-anim fade-up">
-      <span class="ha-class-badge">2027 & 2028 A/L</span>
-      <h2 class="ha-class-title">පන්ති <span>කාලසටහන</span></h2>
-      
-    </div>
 
-    <!-- Tab Buttons -->
-    <div class="ha-class-tabs scroll-anim fade-up">
-      <button class="ha-class-tab-btn active" data-target="ha-siplan">
-        <span class="ha-tab-icon"></span> සිප්ලන් (මහනුවර)
-      </button>
-      <button class="ha-class-tab-btn" data-target="ha-sisip">
-        <span class="ha-tab-icon"></span> සිසිප් (ගම්පහ)
-      </button>
-      <button class="ha-class-tab-btn" data-target="ha-online">
-        <span class="ha-tab-icon"></span> Online (ලංකාවටම)
-      </button>
-    </div>
+    <!-- Home Artist - Class Timetable (2027 & 2028 Side-by-Side Cards) -->
+<section class="ha-tt-section" id="haClassTimetable">
+  <div class="ha-tt-grid">
 
-    <!-- Tab 1: සියත්මින් (කුරුණෑගල) -->
-    <div class="ha-class-content active" id="ha-siplan">
-      <div class="ha-class-grid">
+    <!-- 2027 A/L Column -->
+    <div class="ha-tt-batch-card">
+      <span class="ha-tt-badge">2028 A/L</span>
+      <h3 class="ha-tt-institute">පන්ති කාල සටහන</h3>
+      <div class="ha-tt-divider"></div>
+
+      <div class="ha-tt-class-list">
+        <!-- Theory Class -->
+        <div class="ha-tt-class-item">
+          <div class="ha-tt-class-title">Theory Class</div>
+          <div class="ha-tt-class-time">සෑම සිකුරාදාම | ප.ව. 8.00 - 10.00</div>
+        </div>
+
         
-        <!-- 2027 Batch Card -->
-        <div class="ha-class-card">
-          <div class="ha-card-top">
-            <span class="ha-year-tag">2027 A/L</span>
-            
-          </div>
-          <h3 class="ha-card-heading">සිප්ලන් - මහනුවර</h3>
-          <ul class="ha-schedule-list">
-            <li>
-              <div class="ha-type">Theory Class</div>
-              <div class="ha-datetime">සෑම සෙනසුරාදාම | ප.ව. 1.00 - 5.00</div>
-            </li>
-            <li>
-              <div class="ha-type">Revision Class</div>
-              <div class="ha-datetime">සෑම සිකුරාදාම | පෙ.ව. 7.30 - 2.00</div>
-            </li>
-            <li>
-              <div class="ha-type">Paper Class</div>
-              <div class="ha-datetime">සෑම සිකුරාදාම | <br> <br>(පේපරය ලියවීම) ප.ව. 2.30 - 5.30  <br>(සාකච්චාව) ප.ව. 5.30 - 7.30 </div>
-            </li>
-          </ul>
-        </div>
-
-        <!-- 2028 Batch Card -->
-        <div class="ha-class-card">
-          <div class="ha-card-top">
-            <span class="ha-year-tag">2028 A/L</span>
-           
-          </div>
-          <h3 class="ha-card-heading">සිප්ලන් - මහනුවර</h3>
-          <ul class="ha-schedule-list">
-            <li>
-              <div class="ha-type">Theory Class</div>
-              <div class="ha-datetime">සෑම සෙනසුරාදාම | පෙ.ව. 8.00 - 12.00</div>
-            </li>
-            <li>
-              <div class="ha-type">Paper Class</div>
-              <div class="ha-datetime">සෑම සිකුරාදාම  | ප.ව. 2.30 - 5.30</div>
-            </li>
-          </ul>
-        </div>
-
       </div>
     </div>
 
-    <!-- Tab 2: Online (ලංකාවටම) -->
-    <div class="ha-class-content" id="ha-online">
-      <div class="ha-class-grid">
-        
-        <!-- 2027 Batch Card -->
-        <div class="ha-class-card">
-          <div class="ha-card-top">
-            <span class="ha-year-tag">2027 A/L</span>
-          
-          </div>
-          <h3 class="ha-card-heading">Online (Zoom Live)</h3>
-          <ul class="ha-schedule-list">
-            <li>
-              <div class="ha-type">Theory Class</div>
-              <div class="ha-datetime">සෑම සෙනසුරාදාම | ප.ව. 7.30 - 11.00</div>
-            </li>
-            <li>
-              <div class="ha-type">Revision Class</div>
-              <div class="ha-datetime">සෑම සිකුරාදාම | පෙ.ව. 7.30 - 2.00</div>
-            </li>
-            <!-- <li>
-              <div class="ha-type">Paper Class</div>
-              <div class="ha-datetime">සෑම සිකුරාදාම | ප.ව. 7.00 - 10.00</div>
-            </li> -->
-          </ul>
-        </div>
+    
 
-        <!-- 2028 Batch Card -->
-        <div class="ha-class-card">
-          <div class="ha-card-top">
-            <span class="ha-year-tag">2028 A/L</span>
-           
-          </div>
-          <h3 class="ha-card-heading">Online (Zoom Live)</h3>
-          <ul class="ha-schedule-list">
-            <li>
-              <div class="ha-type">Theory Class</div>
-              <div class="ha-datetime">සෑම ඉරිදාම | ප.ව. 7.30 - 10.30</div>
-            </li>
-            <!-- <li>
-              <div class="ha-type">Paper Class</div>
-              <div class="ha-datetime">සෑම සෙනසුරාදාම | ප.ව. 7.00 - 10.00</div>
-            </li> -->
-          </ul>
-        </div>
+  </div>
+</section>
 
-      </div>
+<!-- Home Artist - 2028 Class Fee & Past Recordings Section -->
+<section class="ha-fee-section" id="haClassFees2028">
+  <div class="ha-fee-container">
+
+    <!-- Section Header -->
+    <div class="ha-fee-header">
+      <span class="ha-fee-badge">2028 A/L CLASS FEES</span>
+      <h2 class="ha-fee-title">2028 පන්ති ගාස්තු සහ පාඩම් පැකේජ විස්තර</h2>
+      <p class="ha-fee-subtitle">2028 සිද්ධාන්ත පන්තිය සහ පසුගිය පාඩම් ලබාගැනීමේ ගාස්තු විස්තර</p>
     </div>
 
-    <!-- Tab 3: (sisip) -->
-    <div class="ha-class-content" id="ha-sisip">
-      <div class="ha-class-grid">
-        
-        <!-- 2027 Batch Card -->
-        <div class="ha-class-card">
-          <div class="ha-card-top">
-            <span class="ha-year-tag">20277 A/L</span>
-           
-          </div>
-          <h3 class="ha-card-heading">සිසිප් - ගම්පහ</h3>
-          <ul class="ha-schedule-list">
-            <li>
-              <div class="ha-type">Theory Class</div>
-              <div class="ha-datetime">සෑම සෙනසුරාදාම | ප.ව. 7.30 - 11.00</div>
-            </li>
-            <li>
-              <div class="ha-type">Revision Class</div>
-              <div class="ha-datetime">සෑම සිකුරාදාම | පෙ.ව. 7.30 - 2.00</div>
-            </li>
-            <!-- <li>
-              <div class="ha-type">Paper Class</div>
-              <div class="ha-datetime">සෑම සිකුරාදාම | ප.ව. 7.00 - 10.00</div>
-            </li> -->
-          </ul>
-        </div>
+    <!-- 2 Cards Grid (2028 Theory + Past Recordings & Tutes) -->
+    <div class="ha-fee-grid">
 
-        <!-- 2028 Batch Card -->
-        <div class="ha-class-card">
-          <div class="ha-card-top">
-            <span class="ha-year-tag">2028 A/L</span>
-            <!-- <span class="ha-medium-tag">සිංහල / English</span> -->
-          </div>
-          <h3 class="ha-card-heading">සිසිප් - ගම්පහ</h3>
-          <ul class="ha-schedule-list">
-            <li>
-              <div class="ha-type">Theory Class</div>
-              <div class="ha-datetime">සෑම ඉරිදාම | ප.ව. 7.30 - 10.30</div>
-            </li>
-            <!-- <li>
-              <div class="ha-type">Paper Class</div>
-              <div class="ha-datetime">සෑම සෙනසුරාදාම | ප.ව. 7.00 - 10.00</div>
-            </li> -->
-          </ul>
+      <!-- 2028 Theory Class -->
+      <div class="ha-fee-card">
+        <span class="ha-fee-year-pill">2028 A/L</span>
+        <div class="ha-fee-plan-name">Theory Class</div>
+        <div class="ha-fee-plan-sub">2028 නව සිද්ධාන්ත පන්තිය සඳහා</div>
+        <div class="ha-fee-price">
+          <span class="ha-fee-currency">රු.</span> 2,500
+          <span class="ha-fee-period">/ මාසයකට</span>
         </div>
-
       </div>
+
+      <!-- Past Recordings & Tutes Special Box -->
+      <div class="ha-fee-card ha-fee-recording-box">
+        <span class="ha-fee-year-pill ha-fee-orange-pill">RECORDINGS + TUTES PACK</span>
+        <div class="ha-fee-plan-name">පසුගිය පාඩම් පැකේජය</div>
+        <div class="ha-fee-plan-sub">
+          පසුගිය පාඩම්වල <strong>සියලු රෙකෝඩින් සහ ටියුට්</strong> රු. 2,500 ක මුදලකට ලබාගත හැක.
+        </div>
+        <div class="ha-fee-price">
+          <span class="ha-fee-currency">රු.</span> 2,500
+          <span class="ha-fee-period">සියලුම රෙකෝඩින් සහ නිබන්ධන සඳහා</span>
+        </div>
+      </div>
+
     </div>
 
   </div>
 </section>
+
+  </div>
+
+</section>
+
+
 
 <!-- Font Awesome Icons (ඔබේ පිටුවේ දැනටමත් තිබේ නම් මෙම පේළිය ඉවත් කරන්න) -->
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -4231,7 +5309,7 @@ html {
                 </div>
 
                 <div class="ha-acc-box scroll-anim fade-up">
-                    <span class="ha-label">ගිණුම් අංකය (Account Number)</span>
+                    <span class="ha-label">ගිණුම් අංකය (Account Number)</span> 
                     <div class="ha-acc-row">
                         <strong class="ha-acc-num">131200110080368</strong>
                         <button type="button" class="ha-copy-btn" onclick="haCopyAcc('131200110080368', this)">
@@ -4266,7 +5344,7 @@ html {
 
 
 
-<section class="sc-section ">
+<section class="sc-section scroll-anim fade-up ">
     <div class="sc-header">
         <span class="sc-badge">STUDENT REVIEWS</span>
         <h2 class="sc-title">අපෙන් ඉගෙන ගත්ත ළමයින්ගේ අදහස්</h2>
@@ -4853,6 +5931,72 @@ function haCopyAcc(accountNumber, btnElement) {
         }, 2000);
     });
 }
+
+
+//tab
+function haShowBatch(year) {
+  document.querySelectorAll('.ha-al-panel').forEach((panel) => {
+    panel.classList.remove('is-active');
+  });
+
+  document.querySelectorAll('.ha-al-batch-btn').forEach((btn) => {
+    btn.classList.toggle('is-active', btn.getAttribute('data-batch') === year);
+  });
+
+  const targetPanel = document.getElementById('haPanel' + year);
+  if (targetPanel) {
+    targetPanel.classList.add('is-active');
+  }
+}
+
+
+//count down 
+(function haInit2027Countdown() {
+  // 2027/08/10 (Sri Lanka Standard Time +05:30)
+  const targetTime = new Date('2027-08-10T00:00:00+05:30').getTime();
+
+  const daysEl = document.getElementById('haCdDays');
+  const hoursEl = document.getElementById('haCdHours');
+  const minutesEl = document.getElementById('haCdMinutes');
+  const secondsEl = document.getElementById('haCdSeconds');
+  const statusEl = document.getElementById('haCdStatus');
+
+  if (!daysEl || !hoursEl || !minutesEl || !secondsEl) return;
+
+  function padTwo(num) {
+    return String(num).padStart(2, '0');
+  }
+
+  function updateCountdown() {
+    const now = Date.now();
+    const diff = targetTime - now;
+
+    if (diff <= 0) {
+      daysEl.textContent = '00';
+      hoursEl.textContent = '00';
+      minutesEl.textContent = '00';
+      secondsEl.textContent = '00';
+      if (statusEl) {
+        statusEl.textContent = '2027 A/L ආරම්භ වී ඇත!';
+      }
+      clearInterval(timerId);
+      return;
+    }
+
+    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+    const minutes = Math.floor((diff / (1000 * 60)) % 60);
+    const seconds = Math.floor((diff / 1000) % 60);
+
+    daysEl.textContent = days < 100 ? padTwo(days) : String(days);
+    hoursEl.textContent = padTwo(hours);
+    minutesEl.textContent = padTwo(minutes);
+    secondsEl.textContent = padTwo(seconds);
+  }
+
+  updateCountdown();
+  const timerId = setInterval(updateCountdown, 1000);
+})();
 
 
 
