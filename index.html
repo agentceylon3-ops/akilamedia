@@ -1041,34 +1041,38 @@ html {
 }
 
 
-/* Contact Section Styles */
+/* Contact Section Styles - Dark Theme */
 .contact-section {
     padding: 60px 20px;
-    background-color: #ffffff;
+    background-color: #0b0b0e;
+    color: #ffffff;
     font-family: 'A-FMBinara', 'Abhaya Libre', sans-serif;
 }
 
 .contact-box {
     max-width: 600px;
     margin: 0 auto;
-    background: #f8f9fa;
+    background-color: #15151c;
     padding: 40px;
     border-radius: 15px;
     text-align: center;
-    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
-    border-top: 5px solid #25D366; /* WhatsApp කොළ පාට */
+    box-shadow: 0 8px 20px #000000;
+    border-top: 5px solid #ffb703;
+    border-right: 1px solid #ffb703;
+    border-bottom: 1px solid #ffb703;
+    border-left: 1px solid #ffb703;
 }
 
 .contact-box .section-title {
     font-size: 26px;
-    color: #2c3e50;
+    color: #ffb703;
     margin-bottom: 15px;
     font-weight: bold;
 }
 
 .contact-description {
     font-size: 16px;
-    color: #555555;
+    color: #cccccc;
     margin-bottom: 30px;
     line-height: 1.6;
 }
@@ -1083,7 +1087,10 @@ html {
 
 .contact-item {
     font-size: 18px;
-    color: #34495e;
+    color: #ffffff;
+    background-color: #1e1e28;
+    padding: 12px 16px;
+    border-radius: 10px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -1092,6 +1099,7 @@ html {
 
 .contact-icon {
     font-size: 20px;
+    color: #ff6b00;
 }
 
 /* WhatsApp බොත්තම */
@@ -1104,15 +1112,15 @@ html {
     align-items: center;
     justify-content: center;
     gap: 10px;
-    background-color: #25D366; /* Official WhatsApp Color */
-    color: #ffffff;
+    background-color: #25D366;
+    color: #0b0b0e;
     font-size: 18px;
     font-weight: bold;
     text-decoration: none;
     padding: 15px 30px;
     border-radius: 30px;
     transition: background-color 0.3s, transform 0.3s;
-    box-shadow: 0 4px 10px rgba(37, 211, 102, 0.3);
+    box-shadow: 0 4px 10px #25D366;
 }
 
 .whatsapp-btn:hover {
@@ -1130,17 +1138,17 @@ html {
     .contact-box {
         padding: 30px 20px;
     }
-    
+
     .contact-box .section-title {
         font-size: 22px;
     }
 
     .whatsapp-btn {
         width: 100%;
-        box-sizing: border-box;
         font-size: 16px;
     }
 }
+
 .divider-line {
     border-top: 1px solid #ffffff; /* සුදු පාට ඉර */
     margin: 12px 0;                 /* උඩින් සහ යටින් ඉඩ (Gap) */
@@ -4870,6 +4878,330 @@ html {
   }
 }
 
+/*poto scrool*/
+.ishan-reviews-sec,
+.ishan-reviews-sec * {
+  box-sizing: border-box;
+}
+
+.ishan-reviews-sec {
+  width: 100%;
+  background-color: #0b0b0e;
+  color: #ffffff;
+  padding: 50px 0;
+  font-family: 'Noto Sans Sinhala', sans-serif;
+}
+
+.ishan-rev-container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.ishan-rev-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.ishan-rev-badge {
+  display: inline-block;
+  background-color: rgba(255, 107, 0, 0.15);
+  color: #ff7b00;
+  border: 1px solid #ffb703;
+  padding: 5px 14px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.ishan-rev-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 8px 0;
+  line-height: 1.3;
+}
+
+.ishan-rev-highlight {
+  color: #ffb703;
+}
+
+.ishan-rev-subtitle {
+  color: #b8b8c2;
+  font-size: 15px;
+  margin: 0;
+}
+
+/* Horizontal Scroll Track */
+.ishan-rev-track {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 16px;
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  padding: 10px 5px 20px 5px;
+}
+
+.ishan-rev-track::-webkit-scrollbar {
+  height: 6px;
+}
+
+.ishan-rev-track::-webkit-scrollbar-track {
+  background: #15151c;
+  border-radius: 10px;
+}
+
+.ishan-rev-track::-webkit-scrollbar-thumb {
+  background: #ff6b00;
+  border-radius: 10px;
+}
+
+/* Photo Card */
+.ishan-rev-card {
+  flex: 0 0 88%;
+  min-width: 88%;
+  scroll-snap-align: center;
+  background-color: #15151c;
+  border: 1.5px solid #ffb703;
+  border-radius: 14px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ishan-rev-card img {
+  width: 100%;
+  height: auto;
+  max-height: 430px;
+  object-fit: contain;
+  border-radius: 8px;
+  display: block;
+}
+
+/* Dots & Hint */
+.ishan-rev-controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 15px;
+  gap: 10px;
+}
+
+.ishan-rev-dots {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  justify-content: center;
+}
+
+.ishan-rev-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background-color: #3a3a46;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.ishan-rev-dot.active {
+  width: 22px;
+  border-radius: 10px;
+  background-color: #ff6b00;
+}
+
+.ishan-rev-hint {
+  font-size: 13px;
+  color: #ffb703;
+  margin: 0;
+}
+
+@media (min-width: 768px) {
+  .ishan-rev-title {
+    font-size: 34px;
+  }
+
+  .ishan-rev-card {
+    flex: 0 0 400px;
+    min-width: 400px;
+  }
+}
+
+
+
+/*tute scrool*/
+/* Tute Covers Section Styles - Dark Theme */
+.ishan-tute-sec {
+  width: 100%;
+  background-color: #0b0b0e;
+  color: #ffffff;
+  padding: 50px 0;
+  font-family: 'A-FMBinara', 'Abhaya Libre', 'Noto Sans Sinhala', sans-serif;
+}
+
+.ishan-tute-container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.ishan-tute-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.ishan-tute-badge {
+  display: inline-block;
+  background-color: #1f1408;
+  color: #ff7b00;
+  border: 1px solid #ffb703;
+  padding: 5px 14px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.ishan-tute-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #ffffff;
+  margin-top: 8px;
+  margin-bottom: 8px;
+  line-height: 1.3;
+}
+
+.ishan-tute-highlight {
+  color: #ffb703;
+}
+
+.ishan-tute-subtitle {
+  color: #cccccc;
+  font-size: 15px;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+/* Horizontal Scroll Track */
+.ishan-tute-track {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 16px;
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  padding-top: 10px;
+  padding-right: 5px;
+  padding-bottom: 20px;
+  padding-left: 5px;
+}
+
+.ishan-tute-track::-webkit-scrollbar {
+  height: 6px;
+}
+
+.ishan-tute-track::-webkit-scrollbar-track {
+  background-color: #15151c;
+  border-radius: 10px;
+}
+
+.ishan-tute-track::-webkit-scrollbar-thumb {
+  background-color: #ff6b00;
+  border-radius: 10px;
+}
+
+/* Tute Cover Card */
+.ishan-tute-card {
+  flex: 0 0 88%;
+  min-width: 88%;
+  scroll-snap-align: center;
+  background-color: #15151c;
+  border-top: 2px solid #ff6b00;
+  border-right: 1px solid #ffb703;
+  border-bottom: 1px solid #ffb703;
+  border-left: 1px solid #ffb703;
+  border-radius: 14px;
+  padding: 10px;
+  box-shadow: 0 8px 20px #000000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ishan-tute-card img {
+  width: 100%;
+  height: auto;
+  max-height: 440px;
+  object-fit: contain;
+  border-radius: 8px;
+  display: block;
+}
+
+/* Dots & Hint */
+.ishan-tute-controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 15px;
+  gap: 10px;
+}
+
+.ishan-tute-dots {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  justify-content: center;
+}
+
+.ishan-tute-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background-color: #3a3a46;
+  border-top: none;
+  border-right: none;
+  border-bottom: none;
+  border-left: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.ishan-tute-dot.active {
+  width: 22px;
+  border-radius: 10px;
+  background-color: #ff6b00;
+}
+
+.ishan-tute-hint {
+  font-size: 13px;
+  color: #ffb703;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .ishan-tute-title {
+    font-size: 34px;
+  }
+
+  .ishan-tute-card {
+    flex: 0 0 400px;
+    min-width: 400px;
+  }
+}
+
 
 
   </style>
@@ -4880,7 +5212,7 @@ html {
     
     <!-- 4 Background Images Slider -->
     <div class="bg-slider">
-      <div class="slide slide-1"></div>
+      <div class="slide slide-1"></div> 
       <div class="slide slide-2"></div>
       <div class="slide slide-3"></div>
       <div class="slide slide-4"></div>
@@ -4894,7 +5226,7 @@ html {
       
       <div class="brand">
         <img src="logo.jpg" alt="Logo" class="logo" data-aos="fade-up" data-aos-duration="1300">
-        <span class="brand-name" data-aos="fade-up" data-aos-duration="1300">තාරුණ්‍යයේ රහම Media පන්තිය </span>
+        <span class="brand-name" data-aos="fade-up" data-aos-duration="1300">සීතල දෙසැම්බරේ Media පන්තිය </span>
       </div>
 
       <h1 class="main-title" data-aos="fade-up" data-aos-duration="1500" style="font-size: 25px;">
@@ -4960,7 +5292,7 @@ html {
             <span class="ats-icon"></span>
             <div>
               <h4>Qualification</h4>
-              <p>පේරාදෙණිය විශ්වවිද්‍යාලයේ සිසුවෙකි  <br> </p>
+              <p>පේරාදෙණිය විශ්වවිද්‍යාලයේ අධ්‍යාපනවේදී ගෞරවය උපාධිධාරියෙකි (B.ED (Hon's))  <br> </p>
             </div>
           </div>
 
@@ -5030,6 +5362,52 @@ html {
    
   </div>
 </section>
+
+<!-- Tute Covers Section Start -->
+<section class="ishan-tute-sec" id="tute-covers">
+  <div class="ishan-tute-container">
+
+    <div class="ishan-tute-header">
+      <span class="ishan-tute-badge">නිබන්ධන කවර</span>
+      <h2 class="ishan-tute-title">අපේ <span class="ishan-tute-highlight">Tute Cover</span> නිර්මාණ</h2>
+      <p class="ishan-tute-subtitle">පන්තියේ සිසුන්ට ලබා දෙන නිබන්ධන කවර පෙළ</p>
+    </div>
+
+    <div class="ishan-tute-track" id="ishanTuteTrack">
+      <div class="ishan-tute-card">
+        <img src="1.jpg" alt="Tute Cover 1">
+      </div>
+      <div class="ishan-tute-card">
+        <img src="2.jpg" alt="Tute Cover 2">
+      </div>
+      <div class="ishan-tute-card">
+        <img src="2027.jpg" alt="Tute Cover 3">
+      </div>
+      <div class="ishan-tute-card">
+        <img src="2028.jpg" alt="Tute Cover 4">
+      </div>
+      <div class="ishan-tute-card">
+        <img src="3.jpg" alt="Tute Cover 5">
+      </div>
+      <div class="ishan-tute-card">
+        <img src="4.jpg" alt="Tute Cover 5">
+      </div>
+    </div>
+
+    <div class="ishan-tute-controls">
+      <div class="ishan-tute-dots" id="ishanTuteDots">
+        <button type="button" class="ishan-tute-dot active" data-index="0" aria-label="1"></button>
+        <button type="button" class="ishan-tute-dot" data-index="1" aria-label="2"></button>
+        <button type="button" class="ishan-tute-dot" data-index="2" aria-label="3"></button>
+        <button type="button" class="ishan-tute-dot" data-index="3" aria-label="4"></button>
+        <button type="button" class="ishan-tute-dot" data-index="4" aria-label="5"></button>
+      </div>
+      <p class="ishan-tute-hint">← අනෙක් කවර බැලීමට පැත්තට scroll කරන්න →</p>
+    </div>
+
+  </div>
+</section>
+<!-- Tute Covers Section End -->
 
 
 
@@ -5246,6 +5624,16 @@ html {
         <div class="ha-fee-price">
           <span class="ha-fee-currency">රු.</span> 2,500
           <span class="ha-fee-period">/ මාසයකට</span>
+        </div>
+      </div>
+
+      <!-- Revision Only -->
+      <div class="ha-fee-card">
+        <div class="ha-fee-plan-name">Recording </div>
+        <div class="ha-fee-plan-sub">පසුගිය පාඩම්වල සියලු සහ ඔබට රු5000ක මුදලකට ලබාගත හැක</div>
+        <div class="ha-fee-price">
+          <span class="ha-fee-currency">රු.</span> 5000
+          
         </div>
       </div>
 
@@ -5502,62 +5890,65 @@ html {
 
 
 
-<section class="sc-section scroll-anim fade-up ">
-    <div class="sc-header">
-        <span class="sc-badge">STUDENT REVIEWS</span>
-        <h2 class="sc-title">අපෙන් ඉගෙන ගත්ත ළමයින්ගේ අදහස්</h2>
-        <div class="sc-divider"></div>
+<!-- Student Reviews Section Start -->
+<section class="ishan-reviews-sec" id="student-reviews">
+  <div class="ishan-rev-container">
+
+    <div class="ishan-rev-header">
+      <span class="ishan-rev-badge">සිසුන්ගේ අදහස්</span>
+      <h2 class="ishan-rev-title">පන්තිය ගැන <span class="ishan-rev-highlight">සිසුන්ගේ අදහස්</span></h2>
+      
     </div>
 
-    <div class="sc-slider-wrapper">
-        <button type="button" class="sc-nav-btn sc-prev-btn" onclick="scScrollSlider(-1)" aria-label="Previous">❮</button>
-
-        <div class="sc-comments-container" id="sc-slider">
-            <!-- ඔයාට ඕන තරම් Photos මෙතනට දාන්න -->
-            <div class="sc-comment-card">
-                <img src="r1.jpg" alt="Student Comment">
-            </div>
-
-            <div class="sc-comment-card">
-                <img src="r2.jpg" alt="Student Comment">
-            </div>
-
-            <div class="sc-comment-card">
-                <img src="r3.jpg" alt="Student Comment">
-            </div>
-
-            <div class="sc-comment-card">
-                <img src="r4.jpg" alt="Student Comment">
-            </div>
-
-            <div class="sc-comment-card">
-                <img src="r5.jpg" alt="Student Comment">
-            </div>
-
-            <div class="sc-comment-card">
-                <img src="r6.jpg" alt="Student Comment">
-            </div>
-
-            <div class="sc-comment-card">
-                <img src="r7.jpg" alt="Student Comment">
-            </div>
-
-            <div class="sc-comment-card">
-                <img src="r8.jpg" alt="Student Comment">
-            </div>
-
-            <div class="sc-comment-card">
-                <img src="r9.jpg" alt="Student Comment">
-            </div>
-
-          
-        </div>
-
-        <button type="button" class="sc-nav-btn sc-next-btn" onclick="scScrollSlider(1)" aria-label="Next">❯</button>
+    <div class="ishan-rev-track" id="ishanRevTrack">
+      <div class="ishan-rev-card">
+        <img src="r1.jpg" alt="Student Comment 1">
+      </div>
+      <div class="ishan-rev-card">
+        <img src="r2.jpg" alt="Student Comment 2">
+      </div>
+      <div class="ishan-rev-card">
+        <img src="r3.jpg" alt="Student Comment 3">
+      </div>
+      <div class="ishan-rev-card">
+        <img src="r4.jpg" alt="Student Comment 4">
+      </div>
+      <div class="ishan-rev-card">
+        <img src="r5.jpg" alt="Student Comment 5">
+      </div>
+      <div class="ishan-rev-card">
+        <img src="r6.jpg" alt="Student Comment 6">
+      </div>
+      <div class="ishan-rev-card">
+        <img src="r7.jpg" alt="Student Comment 7">
+      </div>
+      <div class="ishan-rev-card">
+        <img src="r8.jpg" alt="Student Comment 8">
+      </div>
+      <div class="ishan-rev-card">
+        <img src="r9.jpg" alt="Student Comment 9">
+      </div>
     </div>
 
-    <div class="sc-counter" id="sc-photo-counter">1 / 20</div>
+    <div class="ishan-rev-controls">
+      <div class="ishan-rev-dots" id="ishanRevDots">
+        <button type="button" class="ishan-rev-dot active" data-index="0" aria-label="1"></button>
+        <button type="button" class="ishan-rev-dot" data-index="1" aria-label="2"></button>
+        <button type="button" class="ishan-rev-dot" data-index="2" aria-label="3"></button>
+        <button type="button" class="ishan-rev-dot" data-index="3" aria-label="4"></button>
+        <button type="button" class="ishan-rev-dot" data-index="4" aria-label="5"></button>
+        <button type="button" class="ishan-rev-dot" data-index="5" aria-label="6"></button>
+        <button type="button" class="ishan-rev-dot" data-index="6" aria-label="7"></button>
+        <button type="button" class="ishan-rev-dot" data-index="7" aria-label="8"></button>
+        <button type="button" class="ishan-rev-dot" data-index="8" aria-label="9"></button>
+      </div>
+      <p class="ishan-rev-hint">← අනෙක් අදහස් බැලීමට පැත්තට scroll කරන්න →</p>
+    </div>
+
+  </div>
 </section>
+<!-- Student Reviews Section End -->
+
 
 
 
@@ -5644,12 +6035,12 @@ html {
     
     <!-- Gold Bordered Photo Box -->
     <div class="teacher-img-wrapper scroll-anim zoom-in">
-      <img src="t2.jpg" alt="Teacher Photo" class="teacher-img">
+      <img src="asela.jpg" alt="Teacher Photo" class="teacher-img">
     </div>
 
     <!-- Teacher Bio / Details Side -->
     <div class="teacher-details scroll-anim fade-up" data-delay="200">
-      <span class="sub-tag">ගුරු පියාණන්</span>
+     
       <h2 class="teacher-name">අසේල ප්‍රියභාෂණ</h2>
       <p class="teacher-bio">
         සාම්ප්‍රදායික කටපාඩම් ක්‍රමවේදයෙන් බැහැරව, විෂය කරුණු ගැඹුරින් අවබෝධ කරවමින් විභාග ප්‍රශ්න පත්‍රවලට විශ්වාසයෙන් මුහුණ දීමට සිසුන් පුහුණු කිරීම ඔහුගේ ඉගැන්වීමේ විශේෂත්වයයි..
@@ -5864,81 +6255,48 @@ function haSendWhatsAppReg(event) {
 
 
 //poto scrool
-document.addEventListener("DOMContentLoaded", () => {
-  const section = document.getElementById("ug-class-flyers");
-  if (!section) return;
+(function () {
+  const track = document.getElementById("ishanRevTrack");
+  const dots = document.querySelectorAll(".ishan-rev-dot");
+  if (!track || !dots.length) return;
 
-  const track = section.querySelector("#ugFlyerTrack");
-  const cards = section.querySelectorAll(".ug-flyer-card");
-  const dots = section.querySelectorAll(".ug-flyer-dot");
-  const prevBtn = section.querySelector(".ug-flyer-prev");
-  const nextBtn = section.querySelector(".ug-flyer-next");
+  const cards = track.querySelectorAll(".ishan-rev-card");
 
-  let currentIndex = 0;
-
-  const goToSlide = (index) => {
-    if (index < 0) index = 0;
-    if (index >= cards.length) index = cards.length - 1;
-    currentIndex = index;
-
-    const targetCard = cards[index];
-    if (targetCard) {
-      track.scrollTo({
-        left: targetCard.offsetLeft - track.offsetLeft,
-        behavior: "smooth",
-      });
-    }
-    updateDots(index);
-  };
-
-  const updateDots = (activeIndex) => {
-    dots.forEach((dot, i) => {
-      dot.classList.toggle("active", i === activeIndex);
-    });
-  };
-
-  if (prevBtn) {
-    prevBtn.addEventListener("click", () => {
-      goToSlide(currentIndex - 1);
-    });
-  }
-
-  if (nextBtn) {
-    nextBtn.addEventListener("click", () => {
-      goToSlide(currentIndex + 1);
-    });
-  }
-
-  dots.forEach((dot) => {
-    dot.addEventListener("click", () => {
-      const idx = parseInt(dot.getAttribute("data-index"), 10);
-      goToSlide(idx);
+  dots.forEach(function (dot, index) {
+    dot.addEventListener("click", function () {
+      if (cards[index]) {
+        const scrollLeftPos = cards[index].offsetLeft - track.offsetLeft;
+        track.scrollTo({
+          left: scrollLeftPos,
+          behavior: "smooth"
+        });
+      }
     });
   });
 
-  // Update active dot on manual touch/horizontal scroll
-  let scrollTimeout;
-  track.addEventListener("scroll", () => {
-    clearTimeout(scrollTimeout);
-    scrollTimeout = setTimeout(() => {
-      const trackCenter = track.scrollLeft + track.clientWidth / 2;
-      let closestIdx = 0;
-      let minDiff = Infinity;
+  track.addEventListener("scroll", function () {
+    const trackCenter = track.scrollLeft + track.clientWidth / 2;
+    let closestIndex = 0;
+    let minDistance = Infinity;
 
-      cards.forEach((card, idx) => {
-        const cardCenter = card.offsetLeft - track.offsetLeft + card.offsetWidth / 2;
-        const diff = Math.abs(trackCenter - cardCenter);
-        if (diff < minDiff) {
-          minDiff = diff;
-          closestIdx = idx;
-        }
-      });
+    cards.forEach(function (card, index) {
+      const cardCenter = (card.offsetLeft - track.offsetLeft) + card.offsetWidth / 2;
+      const distance = Math.abs(trackCenter - cardCenter);
+      if (distance < minDistance) {
+        minDistance = distance;
+        closestIndex = index;
+      }
+    });
 
-      currentIndex = closestIdx;
-      updateDots(closestIdx);
-    }, 60);
+    dots.forEach(function (d, i) {
+      if (i === closestIndex) {
+        d.classList.add("active");
+      } else {
+        d.classList.remove("active");
+      }
+    });
   });
-});
+})();
 
 
 //time table
@@ -6180,6 +6538,50 @@ function haShowBatch(year) {
 })();
 
 
+
+//tute cover
+(function () {
+  var tuteTrack = document.getElementById("ishanTuteTrack");
+  var tuteDots = document.querySelectorAll(".ishan-tute-dot");
+  if (!tuteTrack || !tuteDots.length) return;
+
+  var tuteCards = tuteTrack.querySelectorAll(".ishan-tute-card");
+
+  tuteDots.forEach(function (dot, index) {
+    dot.addEventListener("click", function () {
+      if (tuteCards[index]) {
+        var targetScrollLeft = tuteCards[index].offsetLeft - tuteTrack.offsetLeft;
+        tuteTrack.scrollTo({
+          left: targetScrollLeft,
+          behavior: "smooth"
+        });
+      }
+    });
+  });
+
+  tuteTrack.addEventListener("scroll", function () {
+    var trackCenter = tuteTrack.scrollLeft + tuteTrack.clientWidth / 2;
+    var closestIndex = 0;
+    var minDistance = Infinity;
+
+    tuteCards.forEach(function (card, index) {
+      var cardCenter = (card.offsetLeft - tuteTrack.offsetLeft) + card.offsetWidth / 2;
+      var distance = Math.abs(trackCenter - cardCenter);
+      if (distance < minDistance) {
+        minDistance = distance;
+        closestIndex = index;
+      }
+    });
+
+    tuteDots.forEach(function (d, i) {
+      if (i === closestIndex) {
+        d.classList.add("active");
+      } else {
+        d.classList.remove("active");
+      }
+    });
+  });
+})();
 
  </script>
 
